@@ -1,4 +1,3 @@
-s
 +++
 title = 'DocDoc - A Private Medical Documents Organiser and Visualizer'
 date = 2023-09-24T02:27:36+05:30
